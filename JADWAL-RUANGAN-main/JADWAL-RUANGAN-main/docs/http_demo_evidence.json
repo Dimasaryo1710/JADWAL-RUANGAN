@@ -1,0 +1,25 @@
+{
+  "http_demo": "PASS",
+  "krs_status_after_update": [
+    "REVISION",
+    "REVISION"
+  ],
+  "last_transition_actor": [
+    "SISTEM",
+    "SISTEM"
+  ],
+  "channels": [
+    "EMAIL",
+    "PUSH",
+    "SMS"
+  ],
+  "recipient_types": [
+    "AdminObserver",
+    "LecturerObserver",
+    "StudentObserver"
+  ],
+  "calendar_proxy": "text/calendar; UID stable; SEQUENCE 1",
+  "stale_alternative_http_status": 409,
+  "outbox_all_sent": true,
+  "online_llm_called": false
+}

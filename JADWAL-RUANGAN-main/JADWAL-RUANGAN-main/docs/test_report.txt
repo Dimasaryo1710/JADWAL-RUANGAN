@@ -1,0 +1,112 @@
+Command: python verify_success_criteria.py
+Date: 2026-11-27
+
+test_ai_ranking_validated_and_fallback (test_completion.CompletionTests.test_ai_ranking_validated_and_fallback) ... INFO:schedule_system:✅ Room added: A101 (Cap: 40)
+test_api_rejects_invalid_create_and_update (test_completion.CompletionTests.test_api_rejects_invalid_create_and_update) ... INFO:schedule_system:✅ Room added: A101 (Cap: 40)
+test_boundary_and_parallel_overlap (test_completion.CompletionTests.test_boundary_and_parallel_overlap) ... INFO:schedule_system:✅ Room added: A101 (Cap: 40)
+test_conflict_endpoints_with_real_conflict (test_completion.CompletionTests.test_conflict_endpoints_with_real_conflict) ... INFO:schedule_system:✅ Room added: A101 (Cap: 40)
+test_dashboard_and_proxy (test_completion.CompletionTests.test_dashboard_and_proxy) ... INFO:schedule_system:✅ Room added: A101 (Cap: 40)
+test_delete_invalidates_linked_krs (test_completion.CompletionTests.test_delete_invalidates_linked_krs) ... INFO:schedule_system:✅ Room added: A101 (Cap: 40)
+test_interval_index_matches_bruteforce (test_completion.CompletionTests.test_interval_index_matches_bruteforce) ... INFO:schedule_system:✅ Room added: A101 (Cap: 40)
+test_krs_api_and_notifications (test_completion.CompletionTests.test_krs_api_and_notifications) ... INFO:schedule_system:✅ Room added: A101 (Cap: 40)
+test_krs_survives_reopen (test_completion.CompletionTests.test_krs_survives_reopen) ... INFO:schedule_system:✅ Room added: A101 (Cap: 40)
+test_noop_keeps_krs_valid (test_completion.CompletionTests.test_noop_keeps_krs_valid) ... INFO:schedule_system:✅ Room added: A101 (Cap: 40)
+test_observer_failure_isolated (test_completion.CompletionTests.test_observer_failure_isolated) ... INFO:schedule_system:✅ Room added: A101 (Cap: 40)
+test_room_conflict_filtered (test_completion.CompletionTests.test_room_conflict_filtered) ... INFO:schedule_system:✅ Room added: A101 (Cap: 40)
+test_student_conflict_filtered (test_completion.CompletionTests.test_student_conflict_filtered) ... INFO:schedule_system:✅ Room added: A101 (Cap: 40)
+test_suggestion_api (test_completion.CompletionTests.test_suggestion_api) ... INFO:schedule_system:✅ Room added: A101 (Cap: 40)
+test_suggestion_duration_capacity_and_duplicates (test_completion.CompletionTests.test_suggestion_duration_capacity_and_duplicates) ... INFO:schedule_system:✅ Room added: A101 (Cap: 40)
+test_unsafe_slots_filtered_before_top_three (test_completion.CompletionTests.test_unsafe_slots_filtered_before_top_three) ... INFO:schedule_system:✅ Room added: A101 (Cap: 40)
+test_update_invalidates_every_affected_krs (test_completion.CompletionTests.test_update_invalidates_every_affected_krs) ... INFO:schedule_system:✅ Room added: A101 (Cap: 40)
+test_capacity_exceeded (test_schedule_system.TestConflictDetection.test_capacity_exceeded)
+test_case_insensitive_lecturer_name (test_schedule_system.TestConflictDetection.test_case_insensitive_lecturer_name)
+test_lecturer_conflict (test_schedule_system.TestConflictDetection.test_lecturer_conflict)
+test_no_conflicts (test_schedule_system.TestConflictDetection.test_no_conflicts)
+test_room_conflict (test_schedule_system.TestConflictDetection.test_room_conflict)
+test_full_workflow (test_schedule_system.TestIntegration.test_full_workflow)
+test_attach_observer (test_schedule_system.TestObserverPattern.test_attach_observer)
+test_detach_observer (test_schedule_system.TestObserverPattern.test_detach_observer)
+test_duplicate_observer_not_attached_twice (test_schedule_system.TestObserverPattern.test_duplicate_observer_not_attached_twice)
+test_notify_observers (test_schedule_system.TestObserverPattern.test_notify_observers)
+test_room_capacity_exceeded (test_schedule_system.TestRoom.test_room_capacity_exceeded)
+test_room_capacity_ok (test_schedule_system.TestRoom.test_room_capacity_ok)
+test_room_str (test_schedule_system.TestRoom.test_room_str)
+test_create_duplicate_schedule (test_schedule_system.TestSchedulingService.test_create_duplicate_schedule)
+test_create_schedule_success (test_schedule_system.TestSchedulingService.test_create_schedule_success)
+test_delete_schedule (test_schedule_system.TestSchedulingService.test_delete_schedule)
+test_get_schedules_by_day (test_schedule_system.TestSchedulingService.test_get_schedules_by_day)
+test_get_schedules_by_lecturer (test_schedule_system.TestSchedulingService.test_get_schedules_by_lecturer)
+test_get_schedules_by_room (test_schedule_system.TestSchedulingService.test_get_schedules_by_room)
+test_room_management (test_schedule_system.TestSchedulingService.test_room_management)
+test_update_schedule (test_schedule_system.TestSchedulingService.test_update_schedule)
+test_suggest_alternatives (test_schedule_system.TestSchedulingSuggestionEngine.test_suggest_alternatives)
+test_time_slot_overlap_no (test_schedule_system.TestTimeSlot.test_time_slot_overlap_no)
+test_time_slot_overlap_yes (test_schedule_system.TestTimeSlot.test_time_slot_overlap_yes)
+test_time_slot_same (test_schedule_system.TestTimeSlot.test_time_slot_same)
+test_illegal_APPROVED_APPROVED_DOSEN_WALI (test_video_requirements.TransitionMatrixTests.test_illegal_APPROVED_APPROVED_DOSEN_WALI) ... ok
+test_illegal_APPROVED_APPROVED_MAHASISWA (test_video_requirements.TransitionMatrixTests.test_illegal_APPROVED_APPROVED_MAHASISWA) ... ok
+test_illegal_APPROVED_APPROVED_SISTEM (test_video_requirements.TransitionMatrixTests.test_illegal_APPROVED_APPROVED_SISTEM) ... ok
+test_illegal_APPROVED_DRAFT_DOSEN_WALI (test_video_requirements.TransitionMatrixTests.test_illegal_APPROVED_DRAFT_DOSEN_WALI) ... ok
+test_illegal_APPROVED_DRAFT_MAHASISWA (test_video_requirements.TransitionMatrixTests.test_illegal_APPROVED_DRAFT_MAHASISWA) ... ok
+test_illegal_APPROVED_DRAFT_SISTEM (test_video_requirements.TransitionMatrixTests.test_illegal_APPROVED_DRAFT_SISTEM) ... ok
+test_illegal_APPROVED_REVISION_DOSEN_WALI (test_video_requirements.TransitionMatrixTests.test_illegal_APPROVED_REVISION_DOSEN_WALI) ... ok
+test_illegal_APPROVED_REVISION_MAHASISWA (test_video_requirements.TransitionMatrixTests.test_illegal_APPROVED_REVISION_MAHASISWA) ... ok
+test_illegal_APPROVED_SUBMITTED_DOSEN_WALI (test_video_requirements.TransitionMatrixTests.test_illegal_APPROVED_SUBMITTED_DOSEN_WALI) ... ok
+test_illegal_APPROVED_SUBMITTED_MAHASISWA (test_video_requirements.TransitionMatrixTests.test_illegal_APPROVED_SUBMITTED_MAHASISWA) ... ok
+test_illegal_APPROVED_SUBMITTED_SISTEM (test_video_requirements.TransitionMatrixTests.test_illegal_APPROVED_SUBMITTED_SISTEM) ... ok
+test_illegal_DRAFT_APPROVED_DOSEN_WALI (test_video_requirements.TransitionMatrixTests.test_illegal_DRAFT_APPROVED_DOSEN_WALI) ... ok
+test_illegal_DRAFT_APPROVED_MAHASISWA (test_video_requirements.TransitionMatrixTests.test_illegal_DRAFT_APPROVED_MAHASISWA) ... ok
+test_illegal_DRAFT_APPROVED_SISTEM (test_video_requirements.TransitionMatrixTests.test_illegal_DRAFT_APPROVED_SISTEM) ... ok
+test_illegal_DRAFT_DRAFT_DOSEN_WALI (test_video_requirements.TransitionMatrixTests.test_illegal_DRAFT_DRAFT_DOSEN_WALI) ... ok
+test_illegal_DRAFT_DRAFT_MAHASISWA (test_video_requirements.TransitionMatrixTests.test_illegal_DRAFT_DRAFT_MAHASISWA) ... ok
+test_illegal_DRAFT_DRAFT_SISTEM (test_video_requirements.TransitionMatrixTests.test_illegal_DRAFT_DRAFT_SISTEM) ... ok
+test_illegal_DRAFT_REVISION_DOSEN_WALI (test_video_requirements.TransitionMatrixTests.test_illegal_DRAFT_REVISION_DOSEN_WALI) ... ok
+test_illegal_DRAFT_REVISION_MAHASISWA (test_video_requirements.TransitionMatrixTests.test_illegal_DRAFT_REVISION_MAHASISWA) ... ok
+test_illegal_DRAFT_REVISION_SISTEM (test_video_requirements.TransitionMatrixTests.test_illegal_DRAFT_REVISION_SISTEM) ... ok
+test_illegal_DRAFT_SUBMITTED_DOSEN_WALI (test_video_requirements.TransitionMatrixTests.test_illegal_DRAFT_SUBMITTED_DOSEN_WALI) ... ok
+test_illegal_DRAFT_SUBMITTED_SISTEM (test_video_requirements.TransitionMatrixTests.test_illegal_DRAFT_SUBMITTED_SISTEM) ... ok
+test_illegal_REVISION_APPROVED_DOSEN_WALI (test_video_requirements.TransitionMatrixTests.test_illegal_REVISION_APPROVED_DOSEN_WALI) ... ok
+test_illegal_REVISION_APPROVED_MAHASISWA (test_video_requirements.TransitionMatrixTests.test_illegal_REVISION_APPROVED_MAHASISWA) ... ok
+test_illegal_REVISION_APPROVED_SISTEM (test_video_requirements.TransitionMatrixTests.test_illegal_REVISION_APPROVED_SISTEM) ... ok
+test_illegal_REVISION_DRAFT_DOSEN_WALI (test_video_requirements.TransitionMatrixTests.test_illegal_REVISION_DRAFT_DOSEN_WALI) ... ok
+test_illegal_REVISION_DRAFT_MAHASISWA (test_video_requirements.TransitionMatrixTests.test_illegal_REVISION_DRAFT_MAHASISWA) ... ok
+test_illegal_REVISION_DRAFT_SISTEM (test_video_requirements.TransitionMatrixTests.test_illegal_REVISION_DRAFT_SISTEM) ... ok
+test_illegal_REVISION_REVISION_DOSEN_WALI (test_video_requirements.TransitionMatrixTests.test_illegal_REVISION_REVISION_DOSEN_WALI) ... ok
+test_illegal_REVISION_REVISION_MAHASISWA (test_video_requirements.TransitionMatrixTests.test_illegal_REVISION_REVISION_MAHASISWA) ... ok
+test_illegal_REVISION_REVISION_SISTEM (test_video_requirements.TransitionMatrixTests.test_illegal_REVISION_REVISION_SISTEM) ... ok
+test_illegal_REVISION_SUBMITTED_DOSEN_WALI (test_video_requirements.TransitionMatrixTests.test_illegal_REVISION_SUBMITTED_DOSEN_WALI) ... ok
+test_illegal_REVISION_SUBMITTED_SISTEM (test_video_requirements.TransitionMatrixTests.test_illegal_REVISION_SUBMITTED_SISTEM) ... ok
+test_illegal_SUBMITTED_APPROVED_MAHASISWA (test_video_requirements.TransitionMatrixTests.test_illegal_SUBMITTED_APPROVED_MAHASISWA) ... ok
+test_illegal_SUBMITTED_APPROVED_SISTEM (test_video_requirements.TransitionMatrixTests.test_illegal_SUBMITTED_APPROVED_SISTEM) ... ok
+test_illegal_SUBMITTED_DRAFT_DOSEN_WALI (test_video_requirements.TransitionMatrixTests.test_illegal_SUBMITTED_DRAFT_DOSEN_WALI) ... ok
+test_illegal_SUBMITTED_DRAFT_MAHASISWA (test_video_requirements.TransitionMatrixTests.test_illegal_SUBMITTED_DRAFT_MAHASISWA) ... ok
+test_illegal_SUBMITTED_DRAFT_SISTEM (test_video_requirements.TransitionMatrixTests.test_illegal_SUBMITTED_DRAFT_SISTEM) ... ok
+test_illegal_SUBMITTED_REVISION_MAHASISWA (test_video_requirements.TransitionMatrixTests.test_illegal_SUBMITTED_REVISION_MAHASISWA) ... ok
+test_illegal_SUBMITTED_SUBMITTED_DOSEN_WALI (test_video_requirements.TransitionMatrixTests.test_illegal_SUBMITTED_SUBMITTED_DOSEN_WALI) ... ok
+test_illegal_SUBMITTED_SUBMITTED_MAHASISWA (test_video_requirements.TransitionMatrixTests.test_illegal_SUBMITTED_SUBMITTED_MAHASISWA) ... ok
+test_illegal_SUBMITTED_SUBMITTED_SISTEM (test_video_requirements.TransitionMatrixTests.test_illegal_SUBMITTED_SUBMITTED_SISTEM) ... ok
+test_legal_APPROVED_REVISION_SISTEM (test_video_requirements.TransitionMatrixTests.test_legal_APPROVED_REVISION_SISTEM) ... ok
+test_legal_DRAFT_SUBMITTED_MAHASISWA (test_video_requirements.TransitionMatrixTests.test_legal_DRAFT_SUBMITTED_MAHASISWA) ... ok
+test_legal_REVISION_SUBMITTED_MAHASISWA (test_video_requirements.TransitionMatrixTests.test_legal_REVISION_SUBMITTED_MAHASISWA) ... ok
+test_legal_SUBMITTED_APPROVED_DOSEN_WALI (test_video_requirements.TransitionMatrixTests.test_legal_SUBMITTED_APPROVED_DOSEN_WALI) ... ok
+test_legal_SUBMITTED_REVISION_DOSEN_WALI (test_video_requirements.TransitionMatrixTests.test_legal_SUBMITTED_REVISION_DOSEN_WALI) ... ok
+test_legal_SUBMITTED_REVISION_SISTEM (test_video_requirements.TransitionMatrixTests.test_legal_SUBMITTED_REVISION_SISTEM) ... ok
+test_01_observer_not_duplicated_and_three_channels (test_video_requirements.VideoRequirementTests.test_01_observer_not_duplicated_and_three_channels) ... INFO:schedule_system:✅ Room added: A101 (Cap: 40)
+test_02_observer_failure_isolated_retry_bounded (test_video_requirements.VideoRequirementTests.test_02_observer_failure_isolated_retry_bounded) ... INFO:schedule_system:✅ Room added: A101 (Cap: 40)
+test_03_approved_submitted_to_revision_by_system (test_video_requirements.VideoRequirementTests.test_03_approved_submitted_to_revision_by_system) ... INFO:schedule_system:✅ Room added: A101 (Cap: 40)
+test_04_fake_llm_invalid_suggestions_filtered (test_video_requirements.VideoRequirementTests.test_04_fake_llm_invalid_suggestions_filtered) ... INFO:schedule_system:✅ Room added: A101 (Cap: 40)
+test_calendar_and_outbox_api (test_video_requirements.VideoRequirementTests.test_calendar_and_outbox_api) ... INFO:schedule_system:✅ Room added: A101 (Cap: 40)
+test_channel_failure_retry_does_not_duplicate_email (test_video_requirements.VideoRequirementTests.test_channel_failure_retry_does_not_duplicate_email) ... INFO:schedule_system:✅ Room added: A101 (Cap: 40)
+test_create_rejects_conflict_import_can_display_legacy_conflicts (test_video_requirements.VideoRequirementTests.test_create_rejects_conflict_import_can_display_legacy_conflicts) ... INFO:schedule_system:✅ Room added: A101 (Cap: 40)
+test_delivery_sees_committed_schedule_and_krs (test_video_requirements.VideoRequirementTests.test_delivery_sees_committed_schedule_and_krs) ... INFO:schedule_system:✅ Room added: A101 (Cap: 40)
+test_dispatch_before_commit_rejected (test_video_requirements.VideoRequirementTests.test_dispatch_before_commit_rejected) ... INFO:schedule_system:✅ Room added: A101 (Cap: 40)
+test_distinct_room_ids_with_same_name_are_not_a_noop (test_video_requirements.VideoRequirementTests.test_distinct_room_ids_with_same_name_are_not_a_noop) ... INFO:schedule_system:✅ Room added: A101 (Cap: 40)
+test_draft_revision_unchanged_until_submit_validation (test_video_requirements.VideoRequirementTests.test_draft_revision_unchanged_until_submit_validation) ... INFO:schedule_system:✅ Room added: A101 (Cap: 40)
+test_ics_weekly_recurrence_uid_sequence_and_utf8_folding (test_video_requirements.VideoRequirementTests.test_ics_weekly_recurrence_uid_sequence_and_utf8_folding) ... INFO:schedule_system:✅ Room added: A101 (Cap: 40)
+test_restart_recovers_pending_outbox_and_subscribers (test_video_requirements.VideoRequirementTests.test_restart_recovers_pending_outbox_and_subscribers) ... INFO:schedule_system:✅ Room added: A101 (Cap: 40)
+test_rollback_schedule_krs_outbox_together (test_video_requirements.VideoRequirementTests.test_rollback_schedule_krs_outbox_together) ... INFO:schedule_system:✅ Room added: A101 (Cap: 40)
+test_stale_suggestion_returns_409_without_krs_revision (test_video_requirements.VideoRequirementTests.test_stale_suggestion_returns_409_without_krs_revision) ... INFO:schedule_system:✅ Room added: A101 (Cap: 40)
+test_submit_revalidates_student_time_overlap (test_video_requirements.VideoRequirementTests.test_submit_revalidates_student_time_overlap) ... INFO:schedule_system:✅ Room added: A101 (Cap: 40)
+test_transition_api_rejects_illegal_and_edit_approved (test_video_requirements.VideoRequirementTests.test_transition_api_rejects_illegal_and_edit_approved) ... INFO:schedule_system:✅ Room added: A101 (Cap: 40)
+Ran 107 tests in 0.207s
+OK
